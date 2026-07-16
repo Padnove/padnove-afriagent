@@ -38,7 +38,7 @@ dev = [
 ]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/afriagent"]
+packages = ["src/padnove_afriagent"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -53,4 +53,4 @@ select = ["E", "F", "I", "B", "UP"]
 [tool.mypy]
 python_version = "3.11"
 strict = true
-packages = ["afriagent"]
+packages = ["padnove_afriagent"]

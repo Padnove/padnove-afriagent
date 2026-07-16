@@ -1,6 +1,6 @@
 """Tests for the base package."""
 
-from afriagent import __version__
+from padnove_afriagent import __version__
 
 
 def test_package_version() -> None:
