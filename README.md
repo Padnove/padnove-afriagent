@@ -101,6 +101,14 @@ Contribution guidelines will be published soon.
 
 ---
 
+## 📖 Architecture
+
+The complete framework architecture is documented in:
+
+- [Architecture Documentation](docs/architecture.md)
+
+---
+
 ## 📄 License
 
 Apache License 2.0
