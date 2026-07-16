@@ -1,6 +1,6 @@
 """Command-line entry point for Padnove AfriAgent."""
 
-from afriagent import __version__
+from padnove_afriagent import __version__
 
 
 def main() -> None:
